@@ -1,0 +1,32 @@
+#python=3.11.9
+# Install Django and database
+django==5.0 
+mysqlclient
+
+# Install ML and data processing libraries
+numpy 
+pandas 
+scikit-learn 
+tensorflow
+torch 
+torchvision
+
+# Install deep learning recommendation libraries
+deepctr 
+deepmatch
+
+# Install Redis for caching
+redis 
+django-redis
+
+# Install API and utilities
+djangorestframework 
+django-cors-headers
+celery 
+pillow 
+python-decouple
+
+# Install data generation
+faker
+
+
